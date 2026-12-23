@@ -2,7 +2,7 @@
 
 만 4~7세 아이를 위한 한국어·영어 듣기, 말하기, 읽기, 쓰기와 문제 풀기 앱의 배포 파일입니다.
 
-- 갤럭시(안드로이드 8.0 이상): `Malnori_v숫자_Android.apk`
+- 안드로이드 8.0 이상 휴대폰과 태블릿: `Malnori_v숫자_Android.apk`
 - Windows 10, 11: `Malnori_v숫자_Windows.exe` (Edge 또는 Chrome 필요)
 
 앱을 한 번 설치하면 새 버전을 스스로 찾습니다. 받은 파일은 서명과 SHA-256이 맞을 때만 씁니다.
