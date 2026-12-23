@@ -1,0 +1,9 @@
+{
+ "version": "v38",
+ "code": 38,
+ "date": "2026-12-23",
+ "windows": "Malnori_v38_Windows.exe",
+ "windows_sha256": "3f276993dd0cc142a7e3a2d86691d0effbfec091b0c2e62bfaf2aae92f5b6919",
+ "android": "Malnori_v38_Android.apk",
+ "android_sha256": "dcbff0d3b61fbb6514b5654f9365d96847cafcc742f792c60414b9bf505e6ec8"
+}
