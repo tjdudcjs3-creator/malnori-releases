@@ -14,4 +14,4 @@
 
 ## 음성
 
-Supertonic 3(Supertone Inc., MIT 라이선스)로 만든 AI 음성입니다. 자세한 내용은 `VOICE_LICENSE.txt`에 있습니다.
+앱의 목소리는 사람이 녹음한 것이 아니라 AI로 만든 음성입니다. 그림 영상은 ZONOS3-Mini(Zyphra, Apache-2.0), 나머지는 Supertonic 3(Supertone Inc., 모델 OpenRAIL-M, 예제 코드 MIT)으로 만들었습니다. 음성을 만드는 모델은 앱에 들어 있지 않습니다. 자세한 내용은 `VOICE_LICENSE.txt`에 있습니다.
