@@ -1,9 +1,9 @@
 {
- "version": "v40",
- "code": 40,
- "date": "2026-12-23",
- "windows": "Malnori_v40_Windows.exe",
- "windows_sha256": "be5ee972cf8a8dae2dcfc187c89cea1ebc9238243342f393e70e6ea881cc664c",
- "android": "Malnori_v40_Android.apk",
- "android_sha256": "1d3a892b481e90b88f77a2701c038c8e7be8ab375c53442a2473d8b78d667a1b"
+ "version": "v42",
+ "code": 42,
+ "date": "2026-12-24",
+ "windows": "Malnori_v42_Windows.exe",
+ "windows_sha256": "095c891ddab4654c1a59dc902cbe90c811b7dc8bde9d01b94d5a4501f7de7c64",
+ "android": "Malnori_v42_Android.apk",
+ "android_sha256": "8bfce884d9d529d763e4b744e9c52f2d7306e3276f919b8316c931e396a92122"
 }
