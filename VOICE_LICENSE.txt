@@ -2,15 +2,14 @@ Voices in this app are AI-generated, not recordings of a person.
 이 앱의 목소리는 사람이 녹음한 것이 아니라 AI로 만든 음성입니다.
 The app contains only generated audio. No voice model is included.
 
-1. Picture-video narration, made in three steps:
-   - Voice: ZONOS3-Mini by Zyphra, preset voice "Seoyeon". Apache License 2.0.
-     https://huggingface.co/Zyphra/ZONOS3-Mini
-   - Intonation: Qwen3-TTS-12Hz-1.7B-CustomVoice by Alibaba Qwen, preset voice "Sohee". Copyright 2026 Alibaba Cloud. Apache License 2.0.
-     https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
-   - Voice conversion: Chatterbox by Resemble AI. MIT License. Its output carries an inaudible AI watermark (PerTh).
-     https://huggingface.co/ResembleAI/chatterbox
-2. All other speech: Supertonic 3 by Supertone Inc. Model: OpenRAIL-M. Sample code: MIT License.
+All speech is converted to one AI-designed voice. It is not a copy of a real person's voice.
+
+1. Reading of sentences and picture-video narration: Qwen3-TTS-12Hz-1.7B-CustomVoice by Alibaba Qwen, preset voice "Sohee". The target voice was designed with Qwen3-TTS VoiceDesign. Copyright 2026 Alibaba Cloud. Apache License 2.0.
+   https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+2. Reading of short words, letters and English: Supertonic 3 by Supertone Inc. Model: OpenRAIL-M. Sample code: MIT License.
    https://huggingface.co/Supertone/supertonic-3
+3. Voice conversion of all of the above: Chatterbox by Resemble AI. MIT License. Its output carries an inaudible AI watermark (PerTh).
+   https://huggingface.co/ResembleAI/chatterbox
 
 ======================================================================
 
@@ -254,7 +253,7 @@ arbitrarily-targeted use).
 
 ======================================================================
 
-ZONOS3-Mini and Qwen3-TTS
+Qwen3-TTS
 
 Apache License
                            Version 2.0, January 2004

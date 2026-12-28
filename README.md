@@ -1,4 +1,4 @@
-# 반짝 말놀이
+# 별씨앗
 
 만 4~7세 아이를 위한 한국어·영어 듣기, 말하기, 읽기, 쓰기와 문제 풀기 앱의 배포 파일입니다.
 
@@ -14,4 +14,4 @@
 
 ## 음성
 
-앱의 목소리는 사람이 녹음한 것이 아니라 AI로 만든 음성입니다. 그림 영상은 ZONOS3-Mini(Zyphra, Apache-2.0)의 목소리에 Qwen3-TTS(Alibaba Qwen, Apache-2.0)의 억양을 Chatterbox(Resemble AI, MIT)로 옮겨 만들었고, 나머지는 Supertonic 3(Supertone Inc., 모델 OpenRAIL-M, 예제 코드 MIT)으로 만들었습니다. 음성을 만드는 모델은 앱에 들어 있지 않습니다. 자세한 내용은 `VOICE_LICENSE.txt`에 있습니다.
+앱의 목소리는 사람이 녹음한 것이 아니라 AI로 만든 음성입니다. 문장은 Qwen3-TTS(Alibaba Qwen, Apache-2.0)로, 짧은 낱말과 영어는 Supertonic 3(Supertone Inc., 모델 OpenRAIL-M, 예제 코드 MIT)로 읽힌 뒤 Chatterbox(Resemble AI, MIT)로 한 목소리로 맞췄습니다. 음성을 만드는 모델은 앱에 들어 있지 않습니다. 자세한 내용은 `VOICE_LICENSE.txt`에 있습니다.
