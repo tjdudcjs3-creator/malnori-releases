@@ -1,0 +1,38 @@
+별씨앗에 들어 있는 움직이는 그림
+
+1. 움직이는 그림 (Animated Noto Emoji)
+   만든 곳: Google LLC, Noto Emoji
+   주소: https://googlefonts.github.io/noto-emoji-animation/
+   조건: Creative Commons Attribution 4.0 International (CC BY 4.0)
+         https://creativecommons.org/licenses/by/4.0/legalcode
+   바꾼 것: 숫자 자리를 줄여 파일을 작게 했고, 일부 그림은 또렷한 구간만 앞뒤로 재생합니다.
+
+2. 멈춘 그림 (Noto Emoji SVG)
+   만든 곳: Google LLC
+   주소: https://github.com/googlefonts/noto-emoji
+   조건: Apache License 2.0  https://www.apache.org/licenses/LICENSE-2.0
+   바꾼 것: 앱에서 흔들리거나 뛰는 움직임을 더했습니다.
+
+3. 그림을 움직이는 도구: lottie-web 5.13.0 (lottie_light)
+
+The MIT License (MIT)
+
+Copyright (c) 2015 Bodymovin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
